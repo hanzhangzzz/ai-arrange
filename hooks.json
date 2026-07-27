@@ -1,0 +1,29 @@
+{
+  "description": "Project-scoped ai-arrange routing gate for Claude Code and Codex.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "plugin_root=\"${PLUGIN_ROOT:-${CLAUDE_PLUGIN_ROOT:-}}\"; test -n \"$plugin_root\" || { echo 'ai-arrange: plugin root is unavailable' >&2; exit 2; }; \"$plugin_root/hooks/ai-arrange-hook.sh\" --host auto",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "plugin_root=\"${PLUGIN_ROOT:-${CLAUDE_PLUGIN_ROOT:-}}\"; test -n \"$plugin_root\" || { echo 'ai-arrange: plugin root is unavailable' >&2; exit 2; }; \"$plugin_root/hooks/ai-arrange-hook.sh\" --host auto",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

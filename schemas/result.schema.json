@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ai-arrange executor result",
+  "type": "object",
+  "required": ["status", "summary", "changed_files", "verification"],
+  "properties": {
+    "status": {"enum": ["success", "failed"]},
+    "summary": {"type": "string"},
+    "changed_files": {"type": "array", "items": {"type": "string"}},
+    "verification": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": false
+}

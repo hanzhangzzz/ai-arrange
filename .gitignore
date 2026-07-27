@@ -1,0 +1,30 @@
+# Build / distribution
+build/
+dist/
+*.egg-info/
+ai_arrange.egg-info/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local scratch
+save.txt
+*.tmp
+.DS_Store
+
+# Tooling cache
+.omx/
+
+# ai-arrange runtime data (calibration/eval runs, nested submodules)
+.arrange/
+
+# Serena MCP project config (tool-generated)
+.serena/
+
+# Internal task tracking (not for public)
+/2026-q3-arrange-routing/

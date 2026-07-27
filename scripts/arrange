@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+script_dir="$(cd "$(dirname "$0")" && pwd)"
+plugin_root="$(cd "$script_dir/.." && pwd)"
+export PYTHONPATH="$plugin_root${PYTHONPATH:+:$PYTHONPATH}"
+cd "$plugin_root"
+
+exec python3 -m arrange.cli "$@"

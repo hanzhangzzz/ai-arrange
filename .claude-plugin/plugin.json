@@ -1,0 +1,9 @@
+{
+  "name": "ai-arrange",
+  "version": "0.2.4",
+  "description": "Project-scoped deterministic model routing enforced by Claude Code hooks.",
+  "author": {
+    "name": "ai-arrange maintainers"
+  },
+  "commands": "./commands/"
+}

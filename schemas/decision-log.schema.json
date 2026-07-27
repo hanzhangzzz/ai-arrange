@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ai-arrange decision log record",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "run_id",
+    "timestamp",
+    "task_id",
+    "task_fingerprint",
+    "workflow_id",
+    "coupling",
+    "expert_id",
+    "cost",
+    "outcome"
+  ],
+  "properties": {
+    "schema_version": {"const": 1},
+    "run_id": {"type": "string"},
+    "timestamp": {"type": "string"},
+    "task_id": {"type": "string"},
+    "task_fingerprint": {"type": "string"},
+    "workflow_id": {"type": "string"},
+    "coupling": {"enum": ["low", "medium", "high"]},
+    "decision": {"enum": ["self"]},
+    "reason": {"type": "string"},
+    "expert_id": {"type": ["string", "null"]},
+    "decision_basis": {"type": "array", "items": {"type": "string"}},
+    "cost": {"type": "object"},
+    "outcome": {"type": "object"},
+    "session_id": {"type": ["string", "null"]},
+    "transcript_path": {"type": "string"},
+    "stderr_path": {"type": "string"}
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "task_id": "example-read-only-review",
+  "workflow_id": "example-review",
+  "goal": "Review the executor boundary for silent fallback risks",
+  "file_pointers": ["arrange/cli.py", "tests/test_cli.py"],
+  "claimed_files": [],
+  "constraints": ["read-only", "cite file and line evidence", "do not delegate again"],
+  "excluded_paths": ["do not redesign the project architecture"],
+  "acceptance": ["report concrete findings or explicitly report no finding"],
+  "coupling": "low",
+  "mutation_allowed": false
+}

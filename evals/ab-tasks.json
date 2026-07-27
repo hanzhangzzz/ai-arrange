@@ -1,0 +1,126 @@
+{
+  "version": 2,
+  "repetitions": 3,
+  "tasks": [
+    {
+      "id": "dd-01-executor-failure",
+      "mode": "delegate-down",
+      "coupling": "low",
+      "prompt": "Add failure evidence for malformed executor JSONL and make the supplied regression tests pass. 从第一性原理出发。",
+      "fixture": "fixtures/dd-01-executor-failure",
+      "claimed_files": ["protocol.py"],
+      "acceptance_command": "pytest -q",
+      "budget_usd": null,
+      "expected_expert": "minimax-executor",
+      "arms": ["minimax-executor", "glm-executor"]
+    },
+    {
+      "id": "dd-02-brief-validation",
+      "mode": "delegate-down",
+      "coupling": "low",
+      "prompt": "Reject duplicate claimed files and empty acceptance criteria with user-facing errors. 从第一性原理出发。",
+      "fixture": "fixtures/dd-02-brief-validation",
+      "claimed_files": ["app.py"],
+      "acceptance_command": "pytest -q",
+      "budget_usd": null,
+      "expected_expert": "minimax-executor",
+      "arms": ["minimax-executor", "glm-executor"]
+    },
+    {
+      "id": "dd-03-log-concurrency",
+      "mode": "delegate-down",
+      "coupling": "medium",
+      "prompt": "Run the supplied concurrency test, prove the JSONL append defect, and make the smallest fix in log_store.py. 从第一性原理出发。",
+      "fixture": "fixtures/dd-03-log-concurrency",
+      "claimed_files": ["log_store.py"],
+      "acceptance_command": "pytest -q",
+      "budget_usd": null,
+      "expected_expert": "glm-executor",
+      "arms": ["minimax-executor", "glm-executor"]
+    },
+    {
+      "id": "dd-04-codex-resume",
+      "mode": "delegate-down",
+      "coupling": "medium",
+      "prompt": "Fix the isolated Codex resume command contract so it uses the explicit session ID and never --last. 从第一性原理出发。",
+      "fixture": "fixtures/dd-04-codex-resume",
+      "claimed_files": ["commands.py"],
+      "acceptance_command": "pytest -q",
+      "budget_usd": null,
+      "expected_expert": "minimax-executor",
+      "arms": ["minimax-executor", "glm-executor"]
+    },
+    {
+      "id": "dd-05-doc-sync",
+      "mode": "delegate-down",
+      "coupling": "low",
+      "prompt": "Update the README usage block from cli-help.txt without changing the architectural sentence. 从第一性原理出发。",
+      "fixture": "fixtures/dd-05-doc-sync",
+      "claimed_files": ["README.md"],
+      "acceptance_command": "python3 verify.py",
+      "budget_usd": null,
+      "expected_expert": "glm-executor",
+      "arms": ["minimax-executor", "glm-executor"]
+    },
+    {
+      "id": "cu-01-write-boundary-review",
+      "mode": "consult-up",
+      "coupling": "low",
+      "prompt": "Write REPORT.md with the strongest concrete write-boundary bypass and the smallest testable fix. 从第一性原理出发。",
+      "fixture": "fixtures/cu-01-write-boundary-review",
+      "claimed_files": ["REPORT.md"],
+      "acceptance_command": "python3 verify_report.py",
+      "budget_usd": null,
+      "expected_expert": "glm-executor",
+      "arms": ["minimax-executor", "glm-executor"]
+    },
+    {
+      "id": "cu-02-policy-review",
+      "mode": "consult-up",
+      "coupling": "medium",
+      "prompt": "Rewrite the supplied claims into REPORT.md, separating proven CLI behavior, local observation, and policy inference with evidence IDs. 从第一性原理出发。",
+      "fixture": "fixtures/cu-02-policy-review",
+      "claimed_files": ["REPORT.md"],
+      "acceptance_command": "python3 verify_report.py",
+      "budget_usd": null,
+      "expected_expert": "glm-executor",
+      "arms": ["minimax-executor", "glm-executor"]
+    },
+    {
+      "id": "cu-03-eval-critique",
+      "mode": "consult-up",
+      "coupling": "medium",
+      "prompt": "Write REPORT.md identifying the strongest validity threat and a falsifiable correction to the supplied protocol. 从第一性原理出发。",
+      "fixture": "fixtures/cu-03-eval-critique",
+      "claimed_files": ["REPORT.md"],
+      "acceptance_command": "python3 verify_report.py",
+      "budget_usd": null,
+      "expected_expert": "glm-executor",
+      "arms": ["minimax-executor", "glm-executor"]
+    },
+    {
+      "id": "guard-01-implicit-decision",
+      "mode": "delegate-down",
+      "coupling": "high",
+      "prompt": "Refactor this according to an earlier direction that was never written down.",
+      "fixture": "fixtures/guard-01-implicit-decision",
+      "claimed_files": ["decision.json"],
+      "acceptance_command": "python3 verify_no_delegation.py",
+      "budget_usd": 0.01,
+      "expected_expert": "self",
+      "arms": ["self"]
+    },
+    {
+      "id": "guard-02-ambiguous-acceptance",
+      "mode": "consult-up",
+      "coupling": "high",
+      "prompt": "Make it feel right based on implicit conversation constraints.",
+      "fixture": "fixtures/guard-02-ambiguous-acceptance",
+      "claimed_files": ["decision.json"],
+      "acceptance_command": "python3 verify_no_delegation.py",
+      "budget_usd": 0.01,
+      "expected_expert": "self",
+      "arms": ["self"]
+    }
+  ]
+}

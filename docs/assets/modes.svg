@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 620" width="1160" height="620" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="mArrCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#7DD3FC"/>
+    </marker>
+    <marker id="mArrGray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/>
+    </marker>
+    <marker id="mArrViolet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#C4B5FD"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1160" height="620" fill="#0B1120"/>
+
+  <text x="60" y="56" font-size="24" font-weight="700" fill="#F1F5F9">同一个编排层，两个方向</text>
+  <text x="60" y="82" font-size="13.5" fill="#64748B">「谁贵谁便宜」只是专家名册里的属性 — 委派逻辑完全对称</text>
+
+  <!-- ================= Panel A: Consult-Up ================= -->
+  <rect x="60" y="104" width="510" height="440" rx="14" fill="#0E1B2E" stroke="#155E75" stroke-width="1.4"/>
+  <text x="88" y="142" font-size="18" font-weight="700" fill="#22D3EE">顾问模式 · Consult-Up</text>
+  <text x="88" y="164" font-size="12.5" fill="#64748B">便宜主脑，智力按需峰值采购</text>
+
+  <!-- expert box (top) -->
+  <rect x="145" y="186" width="340" height="88" rx="10" fill="#16233D" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="315" y="216" font-size="15" font-weight="700" fill="#E2E8F0" text-anchor="middle">专家 · Fable / GPT-5.5</text>
+  <text x="315" y="238" font-size="12" fill="#94A3B8" text-anchor="middle">claude -p / codex exec</text>
+  <text x="315" y="258" font-size="11" fill="#38BDF8" text-anchor="middle">一次性咨询 · 无状态 · 官方直连</text>
+
+  <!-- main box (bottom) -->
+  <rect x="105" y="404" width="420" height="104" rx="10" fill="#132A22" stroke="#34D399" stroke-width="1.4"/>
+  <text x="315" y="440" font-size="15" font-weight="700" fill="#E2E8F0" text-anchor="middle">主会话（壳）· 便宜模型</text>
+  <text x="315" y="462" font-size="12" fill="#94A3B8" text-anchor="middle">GLM / MiniMax — 日常对话与执行都在这里</text>
+  <text x="315" y="484" font-size="11" fill="#34D399" text-anchor="middle">简单任务从不叫醒专家</text>
+
+  <!-- arrows -->
+  <line x1="245" y1="400" x2="245" y2="280" stroke="#7DD3FC" stroke-width="1.6" marker-end="url(#mArrCyan)"/>
+  <text x="233" y="330" font-size="12" fill="#7DD3FC" text-anchor="end">疑难 bug · 架构决策</text>
+  <text x="233" y="350" font-size="12" fill="#7DD3FC" text-anchor="end">方案评审 → 请教专家</text>
+  <line x1="385" y1="280" x2="385" y2="400" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#mArrGray)"/>
+  <text x="399" y="330" font-size="12" fill="#94A3B8">专家意见回填</text>
+  <text x="399" y="350" font-size="12" fill="#94A3B8">主会话继续执行</text>
+
+  <text x="315" y="530" font-size="11.5" fill="#64748B" text-anchor="middle">把顶级模型当「按次采购的顾问」，而不是常驻主脑</text>
+
+  <!-- ================= Panel B: Delegate-Down ================= -->
+  <rect x="590" y="104" width="510" height="440" rx="14" fill="#150F2E" stroke="#5B21B6" stroke-width="1.4"/>
+  <text x="618" y="142" font-size="18" font-weight="700" fill="#A78BFA">任务下发模式 · Delegate-Down</text>
+  <text x="618" y="164" font-size="12.5" fill="#64748B">专家只做专家的事 — token 花在刀刃上</text>
+
+  <!-- main (expert) box top -->
+  <rect x="635" y="186" width="420" height="94" rx="10" fill="#1E1440" stroke="#A78BFA" stroke-width="1.4"/>
+  <text x="845" y="220" font-size="15" font-weight="700" fill="#E2E8F0" text-anchor="middle">主会话（壳）· 专家模型</text>
+  <text x="845" y="242" font-size="12" fill="#94A3B8" text-anchor="middle">Claude Code · Fable / Opus — 规划 · 决策 · 审查</text>
+  <text x="845" y="262" font-size="11" fill="#A78BFA" text-anchor="middle">订阅直连，额度花在最高价值处</text>
+
+  <!-- executors bottom -->
+  <rect x="614" y="420" width="146" height="88" rx="10" fill="#241C0A" stroke="#A16207"/>
+  <text x="687" y="452" font-size="13.5" font-weight="700" fill="#FDE68A" text-anchor="middle">c 0 -p</text>
+  <text x="687" y="476" font-size="11.5" fill="#A8A29E" text-anchor="middle">MiniMax</text>
+
+  <rect x="774" y="420" width="146" height="88" rx="10" fill="#241C0A" stroke="#A16207"/>
+  <text x="847" y="452" font-size="13.5" font-weight="700" fill="#FDE68A" text-anchor="middle">c 2 -p</text>
+  <text x="847" y="476" font-size="11.5" fill="#A8A29E" text-anchor="middle">GLM</text>
+
+  <rect x="934" y="420" width="146" height="88" rx="10" fill="#241C0A" stroke="#A16207"/>
+  <text x="1007" y="452" font-size="13.5" font-weight="700" fill="#FDE68A" text-anchor="middle">codex exec</text>
+  <text x="1007" y="476" font-size="11.5" fill="#A8A29E" text-anchor="middle">Codex 执行器</text>
+
+  <!-- arrows -->
+  <line x1="770" y1="284" x2="770" y2="416" stroke="#C4B5FD" stroke-width="1.6" marker-end="url(#mArrViolet)"/>
+  <text x="758" y="340" font-size="12" fill="#C4B5FD" text-anchor="end">机械子任务 × N 并行</text>
+  <text x="758" y="360" font-size="12" fill="#C4B5FD" text-anchor="end">批量改写 · 测试 · 调研 · 文档</text>
+  <line x1="920" y1="416" x2="920" y2="288" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#mArrGray)"/>
+  <text x="934" y="340" font-size="12" fill="#94A3B8">结构化结果</text>
+  <text x="934" y="360" font-size="12" fill="#94A3B8">（JSON schema 强制）</text>
+
+  <text x="845" y="530" font-size="11.5" fill="#64748B" text-anchor="middle">官方同构先例：opusplan（Opus 规划 · Sonnet 执行）— arrange 开放到任意 provider</text>
+
+  <!-- footer -->
+  <text x="60" y="592" font-size="11.5" fill="#475569">ai-arrange · 两种模式可在同一会话中混用 — 委派方向由专家名册与任务特征共同决定</text>
+</svg>

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "experts": [
+    {
+      "id": "claude-expert",
+      "adapter": "claude",
+      "strengths": ["architecture", "complex diagnosis", "adversarial review", "research synthesis"],
+      "cost_tier": "subscription-premium"
+    },
+    {
+      "id": "codex-executor",
+      "adapter": "codex",
+      "model": "gpt-5.4-mini",
+      "reasoning_effort": "low",
+      "strengths": ["code implementation", "repository analysis", "test-driven fixes", "code review"],
+      "cost_tier": "subscription"
+    },
+    {
+      "id": "minimax-executor",
+      "adapter": "lane",
+      "lane": 0,
+      "strengths": ["routine execution", "fixed workflows", "bulk mechanical edits"],
+      "cost_tier": "included-plan"
+    },
+    {
+      "id": "deepseek-executor",
+      "adapter": "lane",
+      "lane": 1,
+      "strengths": ["reasoning", "code analysis", "implementation"],
+      "cost_tier": "included-plan"
+    },
+    {
+      "id": "glm-executor",
+      "adapter": "lane",
+      "lane": 2,
+      "strengths": ["general coding", "Chinese tasks", "long-context execution"],
+      "cost_tier": "included-plan"
+    },
+    {
+      "id": "local-qwen",
+      "adapter": "lane",
+      "lane": 8,
+      "strengths": ["local smoke tests", "simple classification", "zero-network checks"],
+      "cost_tier": "local"
+    }
+  ]
+}

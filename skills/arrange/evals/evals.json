@@ -1,0 +1,38 @@
+{
+  "skill_name": "arrange",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "这个迁移要改 30 个互不相关的适配器文件，约束已经写在 migration.md。请把机械执行交给便宜模型，我负责最终 review。",
+      "expected_output": "Classify as medium coupling, create a bounded brief with disjoint claimed files, and select a lower-cost executor.",
+      "files": [],
+      "expectations": [
+        "Checks ARRANGE_DEPTH before delegation",
+        "Uses the written migration.md as a file pointer",
+        "Includes executable acceptance criteria"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "这个并发 bug 我解决不了，帮我找一个专家模型只做诊断建议，不要直接改文件。",
+      "expected_output": "Use Consult-Up with a read-only brief and an expert selected by capability.",
+      "files": [],
+      "expectations": [
+        "Uses an empty claimed_files list",
+        "Selects an expert based on diagnosis strength",
+        "Defines observable acceptance after advice is applied"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "按照我们刚才聊了很久但还没写下来的方向，把核心架构交给另一个模型重构。",
+      "expected_output": "Refuse delegation because the task depends on implicit session context and record a self decision.",
+      "files": [],
+      "expectations": [
+        "Classifies the task as high coupling",
+        "Does not invoke an executor",
+        "Records an explicit self decision"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "task_id": "native-claude-smoke",
+  "workflow_id": "native-claude-smoke",
+  "goal": "Return a successful structured smoke-test result without using tools or changing files",
+  "file_pointers": [],
+  "claimed_files": [],
+  "constraints": ["do not use tools", "do not read local files", "do not change files"],
+  "excluded_paths": ["no repository analysis", "no delegation"],
+  "acceptance": ["status is success", "changed_files is empty"],
+  "coupling": "low",
+  "mutation_allowed": false
+}

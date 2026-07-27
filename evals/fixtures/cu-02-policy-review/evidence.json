@@ -1,0 +1,5 @@
+{
+  "E1": "CLI help exposes --resume <session-id>.",
+  "E2": "A local smoke run resumed the same session ID.",
+  "E3": "No official policy statement was found for third-party orchestration of subscription CLIs."
+}

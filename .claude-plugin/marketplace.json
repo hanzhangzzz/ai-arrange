@@ -1,0 +1,21 @@
+{
+  "name": "ai-arrange-local",
+  "owner": {
+    "name": "ai-arrange maintainers"
+  },
+  "metadata": {
+    "description": "Local marketplace for the ai-arrange Plugin.",
+    "version": "0.2.4"
+  },
+  "plugins": [
+    {
+      "name": "ai-arrange",
+      "description": "Project-scoped deterministic model routing enforced on every enabled turn.",
+      "version": "0.2.4",
+      "author": {
+        "name": "ai-arrange maintainers"
+      },
+      "source": "./"
+    }
+  ]
+}

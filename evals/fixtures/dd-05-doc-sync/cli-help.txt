@@ -1,0 +1,8 @@
+usage: arrange [-h] {run,experts,record,eval} ...
+
+positional arguments:
+  {run,experts,record,eval}
+    run                 execute one delegation brief
+    experts             list routing-safe expert metadata
+    record              record an explicit non-delegation decision
+    eval                prepare and run offline evaluation plans

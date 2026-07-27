@@ -1,0 +1,35 @@
+{
+  "name": "ai-arrange",
+  "version": "0.2.4",
+  "description": "Project-scoped deterministic model routing enforced by host hooks.",
+  "author": {
+    "name": "ai-arrange maintainers"
+  },
+  "license": "UNLICENSED",
+  "keywords": [
+    "routing",
+    "hooks",
+    "delegation",
+    "coding-agents"
+  ],
+  "skills": "./skills/",
+  "commands": "./commands/",
+  "interface": {
+    "displayName": "AI Arrange",
+    "shortDescription": "Route every enabled-project turn with the current session model.",
+    "longDescription": "Adds project-scoped on, off, and status controls plus deterministic UserPromptSubmit and Stop gates. Routing remains owned by the model already backing the current session.",
+    "developerName": "ai-arrange maintainers",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Local",
+      "Hooks"
+    ],
+    "defaultPrompt": [
+      "Turn on AI Arrange for this project.",
+      "Show AI Arrange status for this project.",
+      "Turn off AI Arrange for this project."
+    ],
+    "brandColor": "#315C85"
+  }
+}
