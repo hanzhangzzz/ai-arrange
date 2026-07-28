@@ -28,3 +28,6 @@ save.txt
 
 # Internal task tracking (not for public)
 /2026-q3-arrange-routing/
+
+# Host-generated self-referential symlink (Claude Code skill loader artifact)
+skills/arrange/arrange
